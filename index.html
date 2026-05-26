@@ -3,10 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <title>Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <nav>
+    <nav id="navBar">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#work">Work</a>
@@ -15,12 +19,11 @@
     </nav>
 
     <section id="home">
-        <h1>Welcome to My Portfolio</h1>
+        <h1>Welcome to My Portfolio</h1> <br>
         <p>This is my personal website.</p>
     </section>
     <section id="about">
         <h2>About</h2>
-
         <form>
             <label>Full Name:</label><br>
             <input type="text" name="fullname"><br><br>
@@ -31,7 +34,7 @@
             <label>About Yourself:</label><br>
             <textarea name="about"></textarea><br><br>
 
-            <input type="submit" value="Submit">
+            <input type="submit" value="Submit" id="submit">
         </form>
     </section>
     <section id="work">
@@ -41,7 +44,7 @@
             <input type="text" name="project"><br><br>
             <label>Project Description:</label><br>
             <textarea name="description"></textarea><br><br>
-            <input type="submit" value="Submit">
+            <input type="submit" value="Submit" id="submit">
         </form>
     </section>
     <section id="resume">
@@ -53,7 +56,7 @@
             <input type="text" name="skills"><br><br>
             <label>Experience:</label><br>
             <textarea name="experience"></textarea><br><br>
-            <input type="submit" value="Submit">
+            <input type="submit" value="Submit" id="submit">
         </form>
     </section>
     <section id="contact">
@@ -66,7 +69,7 @@
             <input type="email" name="email"><br><br>
             <label>Message:</label><br>
             <textarea name="message"></textarea><br><br>
-            <input type="submit" value="Send">
+            <input type="submit" value="Send" id="submit">
         </form>
     </section>
     <footer>
